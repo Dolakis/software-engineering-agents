@@ -1,0 +1,3 @@
+# Required only for AnthropicApiBackend — not needed for ClaudeCodeBackend
+anthropic>=0.40.0
+python-dotenv>=1.0.0
